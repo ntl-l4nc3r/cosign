@@ -40,4 +40,4 @@ jobs:
           persist-credentials: false
 
       - name: Do Not Submit
-        uses: chainguard-dev/actions/donotsubmit@eab208ef2d05b13404296a5e194a6b237e8bb213 # v1.6.4
+        uses: chainguard-dev/actions/donotsubmit@e9290faa91aa6b1226df129cb450f2ff49235b92 # v1.6.6
